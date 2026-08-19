@@ -8,6 +8,7 @@ def get_number():
 
 #Function to determine if it is odd or even
 def odd_even(number):
+    print("Returns whether the given number is odd or even")
     if(number%2==0):
         answer="even"
     else:
